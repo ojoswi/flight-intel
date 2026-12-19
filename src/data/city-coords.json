@@ -1,0 +1,1417 @@
+{
+ "Aberdeen, SD": {
+  "lat": 45.449,
+  "lon": -98.422,
+  "ref": "ABR"
+ },
+ "Abilene, TX": {
+  "lat": 32.411,
+  "lon": -99.682,
+  "ref": "ABI"
+ },
+ "Akron, OH": {
+  "lat": 40.916,
+  "lon": -81.442,
+  "ref": "CAK"
+ },
+ "Albany, GA": {
+  "lat": 31.533,
+  "lon": -84.196,
+  "ref": "ABY"
+ },
+ "Albany, NY": {
+  "lat": 42.748,
+  "lon": -73.802,
+  "ref": "ALB"
+ },
+ "Albuquerque, NM": {
+  "lat": 35.04,
+  "lon": -106.609,
+  "ref": "ABQ"
+ },
+ "Alexandria, LA": {
+  "lat": 31.326,
+  "lon": -92.547,
+  "ref": "AEX"
+ },
+ "Allentown/Bethlehem/Easton, PA": {
+  "lat": 40.652,
+  "lon": -75.441,
+  "ref": "ABE"
+ },
+ "Alpena, MI": {
+  "lat": 45.078,
+  "lon": -83.56,
+  "ref": "APN"
+ },
+ "Amarillo, TX": {
+  "lat": 35.218,
+  "lon": -101.706,
+  "ref": "AMA"
+ },
+ "Appleton, WI": {
+  "lat": 44.259,
+  "lon": -88.519,
+  "ref": "ATW"
+ },
+ "Arcata/Eureka, CA": {
+  "lat": 40.978,
+  "lon": -124.109,
+  "ref": "ACV"
+ },
+ "Asheville, NC": {
+  "lat": 35.435,
+  "lon": -82.542,
+  "ref": "AVL"
+ },
+ "Aspen, CO": {
+  "lat": 39.223,
+  "lon": -106.869,
+  "ref": "ASE"
+ },
+ "Atlanta, GA": {
+  "lat": 33.637,
+  "lon": -84.428,
+  "ref": "ATL"
+ },
+ "Atlantic City, NJ": {
+  "lat": 39.456,
+  "lon": -74.578,
+  "ref": "ACY"
+ },
+ "Augusta, GA": {
+  "lat": 33.37,
+  "lon": -81.965,
+  "ref": "AGS"
+ },
+ "Austin, TX": {
+  "lat": 30.198,
+  "lon": -97.662,
+  "ref": "AUS"
+ },
+ "Bakersfield, CA": {
+  "lat": 35.434,
+  "lon": -119.057,
+  "ref": "BFL"
+ },
+ "Baltimore, MD": {
+  "lat": 39.175,
+  "lon": -76.668,
+  "ref": "BWI"
+ },
+ "Bangor, ME": {
+  "lat": 44.806,
+  "lon": -68.827,
+  "ref": "BGR"
+ },
+ "Baton Rouge, LA": {
+  "lat": 30.533,
+  "lon": -91.15,
+  "ref": "BTR"
+ },
+ "Beaumont/Port Arthur, TX": {
+  "lat": 29.951,
+  "lon": -94.021,
+  "ref": "BPT"
+ },
+ "Bellingham, WA": {
+  "lat": 48.793,
+  "lon": -122.538,
+  "ref": "BLI"
+ },
+ "Bemidji, MN": {
+  "lat": 47.511,
+  "lon": -94.935,
+  "ref": "BJI"
+ },
+ "Bend/Redmond, OR": {
+  "lat": 44.254,
+  "lon": -121.15,
+  "ref": "RDM"
+ },
+ "Billings, MT": {
+  "lat": 45.809,
+  "lon": -108.541,
+  "ref": "BIL"
+ },
+ "Binghamton, NY": {
+  "lat": 42.209,
+  "lon": -75.98,
+  "ref": "BGM"
+ },
+ "Birmingham, AL": {
+  "lat": 33.563,
+  "lon": -86.751,
+  "ref": "BHM"
+ },
+ "Bismarck/Mandan, ND": {
+  "lat": 46.773,
+  "lon": -100.747,
+  "ref": "BIS"
+ },
+ "Bloomington/Normal, IL": {
+  "lat": 40.477,
+  "lon": -88.916,
+  "ref": "BMI"
+ },
+ "Boise, ID": {
+  "lat": 43.564,
+  "lon": -116.223,
+  "ref": "BOI"
+ },
+ "Boston, MA": {
+  "lat": 42.362,
+  "lon": -71.008,
+  "ref": "BOS"
+ },
+ "Bozeman, MT": {
+  "lat": 45.779,
+  "lon": -111.154,
+  "ref": "BZN"
+ },
+ "Brainerd, MN": {
+  "lat": 46.403,
+  "lon": -94.13,
+  "ref": "BRD"
+ },
+ "Bristol/Johnson City/Kingsport, TN": {
+  "lat": 36.475,
+  "lon": -82.408,
+  "ref": "TRI"
+ },
+ "Brownsville, TX": {
+  "lat": 25.907,
+  "lon": -97.425,
+  "ref": "BRO"
+ },
+ "Brunswick, GA": {
+  "lat": 31.259,
+  "lon": -81.466,
+  "ref": "BQK"
+ },
+ "Buffalo, NY": {
+  "lat": 42.94,
+  "lon": -78.732,
+  "ref": "BUF"
+ },
+ "Burbank, CA": {
+  "lat": 34.203,
+  "lon": -118.358,
+  "ref": "BUR"
+ },
+ "Burlington, VT": {
+  "lat": 44.472,
+  "lon": -73.153,
+  "ref": "BTV"
+ },
+ "Butte, MT": {
+  "lat": 45.955,
+  "lon": -112.497,
+  "ref": "BTM"
+ },
+ "Carlsbad, CA": {
+  "lat": 33.128,
+  "lon": -117.28,
+  "ref": "CLD"
+ },
+ "Casper, WY": {
+  "lat": 42.907,
+  "lon": -106.462,
+  "ref": "CPR"
+ },
+ "Cedar City, UT": {
+  "lat": 37.701,
+  "lon": -113.099,
+  "ref": "CDC"
+ },
+ "Cedar Rapids/Iowa City, IA": {
+  "lat": 41.885,
+  "lon": -91.711,
+  "ref": "CID"
+ },
+ "Champaign/Urbana, IL": {
+  "lat": 40.039,
+  "lon": -88.278,
+  "ref": "CMI"
+ },
+ "Charleston, SC": {
+  "lat": 32.896,
+  "lon": -80.038,
+  "ref": "CHS"
+ },
+ "Charleston/Dunbar, WV": {
+  "lat": 38.373,
+  "lon": -81.593,
+  "ref": "CRW"
+ },
+ "Charlotte, NC": {
+  "lat": 35.214,
+  "lon": -80.943,
+  "ref": "CLT"
+ },
+ "Charlottesville, VA": {
+  "lat": 38.139,
+  "lon": -78.453,
+  "ref": "CHO"
+ },
+ "Chattanooga, TN": {
+  "lat": 35.035,
+  "lon": -85.204,
+  "ref": "CHA"
+ },
+ "Chicago, IL": {
+  "lat": 41.979,
+  "lon": -87.904,
+  "ref": "ORD"
+ },
+ "Cincinnati, OH": {
+  "lat": 39.049,
+  "lon": -84.668,
+  "ref": "CVG"
+ },
+ "Cleveland, OH": {
+  "lat": 41.412,
+  "lon": -81.85,
+  "ref": "CLE"
+ },
+ "Cody, WY": {
+  "lat": 44.52,
+  "lon": -109.024,
+  "ref": "COD"
+ },
+ "College Station/Bryan, TX": {
+  "lat": 30.589,
+  "lon": -96.364,
+  "ref": "CLL"
+ },
+ "Colorado Springs, CO": {
+  "lat": 38.806,
+  "lon": -104.701,
+  "ref": "COS"
+ },
+ "Columbia, MO": {
+  "lat": 38.818,
+  "lon": -92.22,
+  "ref": "COU"
+ },
+ "Columbia, SC": {
+  "lat": 33.938,
+  "lon": -81.123,
+  "ref": "CAE"
+ },
+ "Columbus, GA": {
+  "lat": 32.516,
+  "lon": -84.94,
+  "ref": "CSG"
+ },
+ "Columbus, MS": {
+  "lat": 33.45,
+  "lon": -88.591,
+  "ref": "GTR"
+ },
+ "Columbus, OH": {
+  "lat": 39.998,
+  "lon": -82.892,
+  "ref": "CMH"
+ },
+ "Corpus Christi, TX": {
+  "lat": 27.77,
+  "lon": -97.501,
+  "ref": "CRP"
+ },
+ "Crescent City, CA": {
+  "lat": 41.779,
+  "lon": -124.236,
+  "ref": "CEC"
+ },
+ "Dallas, TX": {
+  "lat": 32.845,
+  "lon": -96.848,
+  "ref": "DAL"
+ },
+ "Dallas/Fort Worth, TX": {
+  "lat": 32.897,
+  "lon": -97.038,
+  "ref": "DFW"
+ },
+ "Dayton, OH": {
+  "lat": 39.902,
+  "lon": -84.219,
+  "ref": "DAY"
+ },
+ "Daytona Beach, FL": {
+  "lat": 29.183,
+  "lon": -81.059,
+  "ref": "DAB"
+ },
+ "Denver, CO": {
+  "lat": 39.86,
+  "lon": -104.674,
+  "ref": "DEN"
+ },
+ "Des Moines, IA": {
+  "lat": 41.534,
+  "lon": -93.657,
+  "ref": "DSM"
+ },
+ "Detroit, MI": {
+  "lat": 42.214,
+  "lon": -83.354,
+  "ref": "DTW"
+ },
+ "Devils Lake, ND": {
+  "lat": 48.115,
+  "lon": -98.909,
+  "ref": "DVL"
+ },
+ "Dickinson, ND": {
+  "lat": 46.798,
+  "lon": -102.802,
+  "ref": "DIK"
+ },
+ "Dothan, AL": {
+  "lat": 31.321,
+  "lon": -85.45,
+  "ref": "DHN"
+ },
+ "Dubuque, IA": {
+  "lat": 42.402,
+  "lon": -90.71,
+  "ref": "DBQ"
+ },
+ "Duluth, MN": {
+  "lat": 46.842,
+  "lon": -92.199,
+  "ref": "DLH"
+ },
+ "Durango, CO": {
+  "lat": 37.152,
+  "lon": -107.754,
+  "ref": "DRO"
+ },
+ "Eagle, CO": {
+  "lat": 39.643,
+  "lon": -106.918,
+  "ref": "EGE"
+ },
+ "Eau Claire, WI": {
+  "lat": 44.866,
+  "lon": -91.484,
+  "ref": "EAU"
+ },
+ "El Paso, TX": {
+  "lat": 31.81,
+  "lon": -106.376,
+  "ref": "ELP"
+ },
+ "Elko, NV": {
+  "lat": 40.825,
+  "lon": -115.792,
+  "ref": "EKO"
+ },
+ "Elmira/Corning, NY": {
+  "lat": 42.16,
+  "lon": -76.892,
+  "ref": "ELM"
+ },
+ "Erie, PA": {
+  "lat": 42.083,
+  "lon": -80.174,
+  "ref": "ERI"
+ },
+ "Escanaba, MI": {
+  "lat": 45.723,
+  "lon": -87.089,
+  "ref": "ESC"
+ },
+ "Eugene, OR": {
+  "lat": 44.125,
+  "lon": -123.212,
+  "ref": "EUG"
+ },
+ "Evansville, IN": {
+  "lat": 38.037,
+  "lon": -87.532,
+  "ref": "EVV"
+ },
+ "Fargo, ND": {
+  "lat": 46.921,
+  "lon": -96.816,
+  "ref": "FAR"
+ },
+ "Fayetteville, AR": {
+  "lat": 36.282,
+  "lon": -94.307,
+  "ref": "XNA"
+ },
+ "Fayetteville, NC": {
+  "lat": 34.991,
+  "lon": -78.88,
+  "ref": "FAY"
+ },
+ "Flagstaff, AZ": {
+  "lat": 35.14,
+  "lon": -111.67,
+  "ref": "FLG"
+ },
+ "Flint, MI": {
+  "lat": 42.969,
+  "lon": -83.743,
+  "ref": "FNT"
+ },
+ "Fort Lauderdale, FL": {
+  "lat": 26.073,
+  "lon": -80.153,
+  "ref": "FLL"
+ },
+ "Fort Myers, FL": {
+  "lat": 26.535,
+  "lon": -81.753,
+  "ref": "RSW"
+ },
+ "Fort Smith, AR": {
+  "lat": 35.337,
+  "lon": -94.367,
+  "ref": "FSM"
+ },
+ "Fort Wayne, IN": {
+  "lat": 40.979,
+  "lon": -85.194,
+  "ref": "FWA"
+ },
+ "Fresno, CA": {
+  "lat": 36.776,
+  "lon": -119.718,
+  "ref": "FAT"
+ },
+ "Gainesville, FL": {
+  "lat": 29.69,
+  "lon": -82.272,
+  "ref": "GNV"
+ },
+ "Garden City, KS": {
+  "lat": 37.928,
+  "lon": -100.724,
+  "ref": "GCK"
+ },
+ "Gillette, WY": {
+  "lat": 44.349,
+  "lon": -105.539,
+  "ref": "GCC"
+ },
+ "Grand Forks, ND": {
+  "lat": 47.949,
+  "lon": -97.176,
+  "ref": "GFK"
+ },
+ "Grand Island, NE": {
+  "lat": 40.967,
+  "lon": -98.31,
+  "ref": "GRI"
+ },
+ "Grand Junction, CO": {
+  "lat": 39.127,
+  "lon": -108.529,
+  "ref": "GJT"
+ },
+ "Grand Rapids, MI": {
+  "lat": 42.881,
+  "lon": -85.523,
+  "ref": "GRR"
+ },
+ "Great Falls, MT": {
+  "lat": 47.482,
+  "lon": -111.371,
+  "ref": "GTF"
+ },
+ "Green Bay, WI": {
+  "lat": 44.483,
+  "lon": -88.131,
+  "ref": "GRB"
+ },
+ "Greensboro/High Point, NC": {
+  "lat": 36.099,
+  "lon": -79.937,
+  "ref": "GSO"
+ },
+ "Greer, SC": {
+  "lat": 34.896,
+  "lon": -82.219,
+  "ref": "GSP"
+ },
+ "Gulfport/Biloxi, MS": {
+  "lat": 30.406,
+  "lon": -89.07,
+  "ref": "GPT"
+ },
+ "Gunnison, CO": {
+  "lat": 38.535,
+  "lon": -106.935,
+  "ref": "GUC"
+ },
+ "Hancock/Houghton, MI": {
+  "lat": 47.168,
+  "lon": -88.489,
+  "ref": "CMX"
+ },
+ "Harlingen/San Benito, TX": {
+  "lat": 26.229,
+  "lon": -97.654,
+  "ref": "HRL"
+ },
+ "Harrisburg, PA": {
+  "lat": 40.193,
+  "lon": -76.762,
+  "ref": "MDT"
+ },
+ "Hartford, CT": {
+  "lat": 41.939,
+  "lon": -72.688,
+  "ref": "BDL"
+ },
+ "Hattiesburg/Laurel, MS": {
+  "lat": 31.467,
+  "lon": -89.337,
+  "ref": "PIB"
+ },
+ "Hayden, CO": {
+  "lat": 40.481,
+  "lon": -107.218,
+  "ref": "HDN"
+ },
+ "Hays, KS": {
+  "lat": 38.845,
+  "lon": -99.273,
+  "ref": "HYS"
+ },
+ "Helena, MT": {
+  "lat": 46.607,
+  "lon": -111.983,
+  "ref": "HLN"
+ },
+ "Hibbing, MN": {
+  "lat": 47.385,
+  "lon": -92.837,
+  "ref": "HIB"
+ },
+ "Hobbs, NM": {
+  "lat": 32.688,
+  "lon": -103.217,
+  "ref": "HOB"
+ },
+ "Houston, TX": {
+  "lat": 29.984,
+  "lon": -95.341,
+  "ref": "IAH"
+ },
+ "Huntsville, AL": {
+  "lat": 34.636,
+  "lon": -86.774,
+  "ref": "HSV"
+ },
+ "Idaho Falls, ID": {
+  "lat": 43.515,
+  "lon": -112.071,
+  "ref": "IDA"
+ },
+ "Indianapolis, IN": {
+  "lat": 39.717,
+  "lon": -86.294,
+  "ref": "IND"
+ },
+ "International Falls, MN": {
+  "lat": 48.566,
+  "lon": -93.403,
+  "ref": "INL"
+ },
+ "Iron Mountain/Kingsfd, MI": {
+  "lat": 45.818,
+  "lon": -88.115,
+  "ref": "IMT"
+ },
+ "Islip, NY": {
+  "lat": 40.796,
+  "lon": -73.102,
+  "ref": "ISP"
+ },
+ "Ithaca/Cortland, NY": {
+  "lat": 42.491,
+  "lon": -76.458,
+  "ref": "ITH"
+ },
+ "Jackson, WY": {
+  "lat": 43.607,
+  "lon": -110.738,
+  "ref": "JAC"
+ },
+ "Jackson/Vicksburg, MS": {
+  "lat": 32.311,
+  "lon": -90.076,
+  "ref": "JAN"
+ },
+ "Jacksonville, FL": {
+  "lat": 30.492,
+  "lon": -81.688,
+  "ref": "JAX"
+ },
+ "Jacksonville/Camp Lejeune, NC": {
+  "lat": 34.829,
+  "lon": -77.612,
+  "ref": "OAJ"
+ },
+ "Jamestown, ND": {
+  "lat": 46.93,
+  "lon": -98.678,
+  "ref": "JMS"
+ },
+ "Joplin, MO": {
+  "lat": 37.152,
+  "lon": -94.498,
+  "ref": "JLN"
+ },
+ "Kalamazoo, MI": {
+  "lat": 42.232,
+  "lon": -85.55,
+  "ref": "AZO"
+ },
+ "Kalispell, MT": {
+  "lat": 48.311,
+  "lon": -114.256,
+  "ref": "FCA"
+ },
+ "Kansas City, MO": {
+  "lat": 39.302,
+  "lon": -94.714,
+  "ref": "MCI"
+ },
+ "Key West, FL": {
+  "lat": 24.556,
+  "lon": -81.76,
+  "ref": "EYW"
+ },
+ "Killeen, TX": {
+  "lat": 31.067,
+  "lon": -97.829,
+  "ref": "GRK"
+ },
+ "Knoxville, TN": {
+  "lat": 35.811,
+  "lon": -83.994,
+  "ref": "TYS"
+ },
+ "La Crosse, WI": {
+  "lat": 43.879,
+  "lon": -91.257,
+  "ref": "LSE"
+ },
+ "Lafayette, LA": {
+  "lat": 30.205,
+  "lon": -91.988,
+  "ref": "LFT"
+ },
+ "Lake Charles, LA": {
+  "lat": 30.126,
+  "lon": -93.223,
+  "ref": "LCH"
+ },
+ "Lansing, MI": {
+  "lat": 42.778,
+  "lon": -84.586,
+  "ref": "LAN"
+ },
+ "Laramie, WY": {
+  "lat": 41.312,
+  "lon": -105.675,
+  "ref": "LAR"
+ },
+ "Laredo, TX": {
+  "lat": 27.544,
+  "lon": -99.462,
+  "ref": "LRD"
+ },
+ "Las Vegas, NV": {
+  "lat": 36.083,
+  "lon": -115.152,
+  "ref": "LAS"
+ },
+ "Latrobe, PA": {
+  "lat": 40.276,
+  "lon": -79.405,
+  "ref": "LBE"
+ },
+ "Lawton/Fort Sill, OK": {
+  "lat": 34.568,
+  "lon": -98.417,
+  "ref": "LAW"
+ },
+ "Lewiston, ID": {
+  "lat": 46.375,
+  "lon": -117.015,
+  "ref": "LWS"
+ },
+ "Lexington, KY": {
+  "lat": 38.035,
+  "lon": -84.607,
+  "ref": "LEX"
+ },
+ "Lincoln, NE": {
+  "lat": 40.845,
+  "lon": -96.762,
+  "ref": "LNK"
+ },
+ "Little Rock, AR": {
+  "lat": 34.729,
+  "lon": -92.224,
+  "ref": "LIT"
+ },
+ "Long Beach, CA": {
+  "lat": 33.817,
+  "lon": -118.15,
+  "ref": "LGB"
+ },
+ "Longview, TX": {
+  "lat": 32.384,
+  "lon": -94.712,
+  "ref": "GGG"
+ },
+ "Los Angeles, CA": {
+  "lat": 33.943,
+  "lon": -118.408,
+  "ref": "LAX"
+ },
+ "Louisville, KY": {
+  "lat": 38.171,
+  "lon": -85.735,
+  "ref": "SDF"
+ },
+ "Lubbock, TX": {
+  "lat": 33.664,
+  "lon": -101.823,
+  "ref": "LBB"
+ },
+ "Madison, WI": {
+  "lat": 43.14,
+  "lon": -89.338,
+  "ref": "MSN"
+ },
+ "Mammoth Lakes, CA": {
+  "lat": 37.625,
+  "lon": -118.843,
+  "ref": "MMH"
+ },
+ "Manchester, NH": {
+  "lat": 42.933,
+  "lon": -71.436,
+  "ref": "MHT"
+ },
+ "Manhattan/Ft. Riley, KS": {
+  "lat": 39.141,
+  "lon": -96.671,
+  "ref": "MHK"
+ },
+ "Marquette, MI": {
+  "lat": 46.354,
+  "lon": -87.395,
+  "ref": "MQT"
+ },
+ "Medford, OR": {
+  "lat": 42.374,
+  "lon": -122.873,
+  "ref": "MFR"
+ },
+ "Melbourne, FL": {
+  "lat": 28.102,
+  "lon": -80.641,
+  "ref": "MLB"
+ },
+ "Memphis, TN": {
+  "lat": 35.044,
+  "lon": -89.976,
+  "ref": "MEM"
+ },
+ "Meridian, MS": {
+  "lat": 32.333,
+  "lon": -88.752,
+  "ref": "MEI"
+ },
+ "Miami, FL": {
+  "lat": 25.796,
+  "lon": -80.29,
+  "ref": "MIA"
+ },
+ "Midland/Odessa, TX": {
+  "lat": 31.942,
+  "lon": -102.202,
+  "ref": "MAF"
+ },
+ "Milwaukee, WI": {
+  "lat": 42.947,
+  "lon": -87.897,
+  "ref": "MKE"
+ },
+ "Minneapolis, MN": {
+  "lat": 44.88,
+  "lon": -93.222,
+  "ref": "MSP"
+ },
+ "Minot, ND": {
+  "lat": 48.258,
+  "lon": -101.279,
+  "ref": "MOT"
+ },
+ "Mission/McAllen/Edinburg, TX": {
+  "lat": 26.176,
+  "lon": -98.238,
+  "ref": "MFE"
+ },
+ "Missoula, MT": {
+  "lat": 46.916,
+  "lon": -114.091,
+  "ref": "MSO"
+ },
+ "Moab, UT": {
+  "lat": 38.755,
+  "lon": -109.755,
+  "ref": "CNY"
+ },
+ "Mobile, AL": {
+  "lat": 30.691,
+  "lon": -88.243,
+  "ref": "MOB"
+ },
+ "Moline, IL": {
+  "lat": 41.449,
+  "lon": -90.507,
+  "ref": "MLI"
+ },
+ "Monroe, LA": {
+  "lat": 32.511,
+  "lon": -92.038,
+  "ref": "MLU"
+ },
+ "Monterey, CA": {
+  "lat": 36.587,
+  "lon": -121.844,
+  "ref": "MRY"
+ },
+ "Montgomery, AL": {
+  "lat": 32.301,
+  "lon": -86.394,
+  "ref": "MGM"
+ },
+ "Montrose/Delta, CO": {
+  "lat": 38.51,
+  "lon": -107.894,
+  "ref": "MTJ"
+ },
+ "Mosinee, WI": {
+  "lat": 44.777,
+  "lon": -89.67,
+  "ref": "CWA"
+ },
+ "Muskegon, MI": {
+  "lat": 43.169,
+  "lon": -86.238,
+  "ref": "MKG"
+ },
+ "Myrtle Beach, SC": {
+  "lat": 33.68,
+  "lon": -78.928,
+  "ref": "MYR"
+ },
+ "Nashville, TN": {
+  "lat": 36.124,
+  "lon": -86.678,
+  "ref": "BNA"
+ },
+ "New Bern/Morehead/Beaufort, NC": {
+  "lat": 35.073,
+  "lon": -77.043,
+  "ref": "EWN"
+ },
+ "New Orleans, LA": {
+  "lat": 29.993,
+  "lon": -90.265,
+  "ref": "MSY"
+ },
+ "New York, NY": {
+  "lat": 40.639,
+  "lon": -73.779,
+  "ref": "JFK"
+ },
+ "Newark, NJ": {
+  "lat": 40.689,
+  "lon": -74.171,
+  "ref": "EWR"
+ },
+ "Newburgh/Poughkeepsie, NY": {
+  "lat": 41.504,
+  "lon": -74.109,
+  "ref": "SWF"
+ },
+ "Newport News/Williamsburg, VA": {
+  "lat": 37.132,
+  "lon": -76.493,
+  "ref": "PHF"
+ },
+ "Niagara Falls, NY": {
+  "lat": 43.107,
+  "lon": -78.946,
+  "ref": "IAG"
+ },
+ "Norfolk, VA": {
+  "lat": 36.895,
+  "lon": -76.201,
+  "ref": "ORF"
+ },
+ "North Bend/Coos Bay, OR": {
+  "lat": 43.417,
+  "lon": -124.246,
+  "ref": "OTH"
+ },
+ "Oakland, CA": {
+  "lat": 37.72,
+  "lon": -122.221,
+  "ref": "OAK"
+ },
+ "Oklahoma City, OK": {
+  "lat": 35.393,
+  "lon": -97.598,
+  "ref": "OKC"
+ },
+ "Omaha, NE": {
+  "lat": 41.303,
+  "lon": -95.894,
+  "ref": "OMA"
+ },
+ "Ontario, CA": {
+  "lat": 34.056,
+  "lon": -117.601,
+  "ref": "ONT"
+ },
+ "Orlando, FL": {
+  "lat": 28.429,
+  "lon": -81.309,
+  "ref": "MCO"
+ },
+ "Paducah, KY": {
+  "lat": 37.061,
+  "lon": -88.774,
+  "ref": "PAH"
+ },
+ "Palm Springs, CA": {
+  "lat": 33.83,
+  "lon": -116.507,
+  "ref": "PSP"
+ },
+ "Panama City, FL": {
+  "lat": 30.358,
+  "lon": -85.796,
+  "ref": "ECP"
+ },
+ "Pasco/Kennewick/Richland, WA": {
+  "lat": 46.265,
+  "lon": -119.119,
+  "ref": "PSC"
+ },
+ "Pellston, MI": {
+  "lat": 45.571,
+  "lon": -84.797,
+  "ref": "PLN"
+ },
+ "Pensacola, FL": {
+  "lat": 30.473,
+  "lon": -87.187,
+  "ref": "PNS"
+ },
+ "Peoria, IL": {
+  "lat": 40.664,
+  "lon": -89.693,
+  "ref": "PIA"
+ },
+ "Philadelphia, PA": {
+  "lat": 39.872,
+  "lon": -75.241,
+  "ref": "PHL"
+ },
+ "Phoenix, AZ": {
+  "lat": 33.435,
+  "lon": -112.006,
+  "ref": "PHX"
+ },
+ "Pittsburgh, PA": {
+  "lat": 40.492,
+  "lon": -80.233,
+  "ref": "PIT"
+ },
+ "Plattsburgh, NY": {
+  "lat": 44.651,
+  "lon": -73.468,
+  "ref": "PBG"
+ },
+ "Pocatello, ID": {
+  "lat": 42.91,
+  "lon": -112.596,
+  "ref": "PIH"
+ },
+ "Portland, ME": {
+  "lat": 43.646,
+  "lon": -70.309,
+  "ref": "PWM"
+ },
+ "Portland, OR": {
+  "lat": 45.589,
+  "lon": -122.598,
+  "ref": "PDX"
+ },
+ "Providence, RI": {
+  "lat": 41.724,
+  "lon": -71.428,
+  "ref": "PVD"
+ },
+ "Pueblo, CO": {
+  "lat": 38.289,
+  "lon": -104.497,
+  "ref": "PUB"
+ },
+ "Raleigh/Durham, NC": {
+  "lat": 35.878,
+  "lon": -78.787,
+  "ref": "RDU"
+ },
+ "Rapid City, SD": {
+  "lat": 44.045,
+  "lon": -103.057,
+  "ref": "RAP"
+ },
+ "Redding, CA": {
+  "lat": 40.509,
+  "lon": -122.293,
+  "ref": "RDD"
+ },
+ "Reno, NV": {
+  "lat": 39.499,
+  "lon": -119.768,
+  "ref": "RNO"
+ },
+ "Rhinelander, WI": {
+  "lat": 45.631,
+  "lon": -89.467,
+  "ref": "RHI"
+ },
+ "Richmond, VA": {
+  "lat": 37.505,
+  "lon": -77.32,
+  "ref": "RIC"
+ },
+ "Roanoke, VA": {
+  "lat": 37.325,
+  "lon": -79.975,
+  "ref": "ROA"
+ },
+ "Rochester, MN": {
+  "lat": 43.908,
+  "lon": -92.5,
+  "ref": "RST"
+ },
+ "Rochester, NY": {
+  "lat": 43.119,
+  "lon": -77.672,
+  "ref": "ROC"
+ },
+ "Rock Springs, WY": {
+  "lat": 41.594,
+  "lon": -109.065,
+  "ref": "RKS"
+ },
+ "Roswell, NM": {
+  "lat": 33.302,
+  "lon": -104.531,
+  "ref": "ROW"
+ },
+ "Sacramento, CA": {
+  "lat": 38.695,
+  "lon": -121.591,
+  "ref": "SMF"
+ },
+ "Saginaw/Bay City/Midland, MI": {
+  "lat": 43.533,
+  "lon": -84.08,
+  "ref": "MBS"
+ },
+ "Salt Lake City, UT": {
+  "lat": 40.789,
+  "lon": -111.98,
+  "ref": "SLC"
+ },
+ "San Angelo, TX": {
+  "lat": 31.358,
+  "lon": -100.496,
+  "ref": "SJT"
+ },
+ "San Antonio, TX": {
+  "lat": 29.534,
+  "lon": -98.47,
+  "ref": "SAT"
+ },
+ "San Diego, CA": {
+  "lat": 32.734,
+  "lon": -117.19,
+  "ref": "SAN"
+ },
+ "San Francisco, CA": {
+  "lat": 37.62,
+  "lon": -122.375,
+  "ref": "SFO"
+ },
+ "San Jose, CA": {
+  "lat": 37.362,
+  "lon": -121.929,
+  "ref": "SJC"
+ },
+ "San Luis Obispo, CA": {
+  "lat": 35.237,
+  "lon": -120.642,
+  "ref": "SBP"
+ },
+ "Santa Ana, CA": {
+  "lat": 33.675,
+  "lon": -117.869,
+  "ref": "SNA"
+ },
+ "Santa Barbara, CA": {
+  "lat": 34.426,
+  "lon": -119.84,
+  "ref": "SBA"
+ },
+ "Santa Fe, NM": {
+  "lat": 35.617,
+  "lon": -106.089,
+  "ref": "SAF"
+ },
+ "Santa Maria, CA": {
+  "lat": 34.899,
+  "lon": -120.457,
+  "ref": "SMX"
+ },
+ "Sarasota/Bradenton, FL": {
+  "lat": 27.395,
+  "lon": -82.554,
+  "ref": "SRQ"
+ },
+ "Sault Ste. Marie, MI": {
+  "lat": 46.251,
+  "lon": -84.472,
+  "ref": "CIU"
+ },
+ "Savannah, GA": {
+  "lat": 32.127,
+  "lon": -81.2,
+  "ref": "SAV"
+ },
+ "Scranton/Wilkes-Barre, PA": {
+  "lat": 41.338,
+  "lon": -75.723,
+  "ref": "AVP"
+ },
+ "Seattle, WA": {
+  "lat": 47.448,
+  "lon": -122.31,
+  "ref": "SEA"
+ },
+ "Shreveport, LA": {
+  "lat": 32.445,
+  "lon": -93.827,
+  "ref": "SHV"
+ },
+ "Sioux City, IA": {
+  "lat": 42.398,
+  "lon": -96.382,
+  "ref": "SUX"
+ },
+ "Sioux Falls, SD": {
+  "lat": 43.585,
+  "lon": -96.741,
+  "ref": "FSD"
+ },
+ "South Bend, IN": {
+  "lat": 41.708,
+  "lon": -86.317,
+  "ref": "SBN"
+ },
+ "Spokane, WA": {
+  "lat": 47.62,
+  "lon": -117.534,
+  "ref": "GEG"
+ },
+ "Springfield, IL": {
+  "lat": 39.844,
+  "lon": -89.678,
+  "ref": "SPI"
+ },
+ "Springfield, MO": {
+  "lat": 37.245,
+  "lon": -93.389,
+  "ref": "SGF"
+ },
+ "St. Augustine, FL": {
+  "lat": 29.959,
+  "lon": -81.34,
+  "ref": "UST"
+ },
+ "St. Cloud, MN": {
+  "lat": 45.547,
+  "lon": -94.06,
+  "ref": "STC"
+ },
+ "St. George, UT": {
+  "lat": 37.036,
+  "lon": -113.51,
+  "ref": "SGU"
+ },
+ "St. Louis, MO": {
+  "lat": 38.749,
+  "lon": -90.37,
+  "ref": "STL"
+ },
+ "State College, PA": {
+  "lat": 40.849,
+  "lon": -77.849,
+  "ref": "SCE"
+ },
+ "Sun Valley/Hailey/Ketchum, ID": {
+  "lat": 43.504,
+  "lon": -114.296,
+  "ref": "SUN"
+ },
+ "Syracuse, NY": {
+  "lat": 43.111,
+  "lon": -76.106,
+  "ref": "SYR"
+ },
+ "Tallahassee, FL": {
+  "lat": 30.401,
+  "lon": -84.354,
+  "ref": "TLH"
+ },
+ "Tampa, FL": {
+  "lat": 27.976,
+  "lon": -82.533,
+  "ref": "TPA"
+ },
+ "Texarkana, AR": {
+  "lat": 33.454,
+  "lon": -93.991,
+  "ref": "TXK"
+ },
+ "Toledo, OH": {
+  "lat": 41.587,
+  "lon": -83.808,
+  "ref": "TOL"
+ },
+ "Traverse City, MI": {
+  "lat": 44.741,
+  "lon": -85.582,
+  "ref": "TVC"
+ },
+ "Trenton, NJ": {
+  "lat": 40.277,
+  "lon": -74.814,
+  "ref": "TTN"
+ },
+ "Tucson, AZ": {
+  "lat": 32.115,
+  "lon": -110.938,
+  "ref": "TUS"
+ },
+ "Tulsa, OK": {
+  "lat": 36.197,
+  "lon": -95.886,
+  "ref": "TUL"
+ },
+ "Twin Falls, ID": {
+  "lat": 42.482,
+  "lon": -114.488,
+  "ref": "TWF"
+ },
+ "Tyler, TX": {
+  "lat": 32.354,
+  "lon": -95.402,
+  "ref": "TYR"
+ },
+ "Valdosta, GA": {
+  "lat": 30.782,
+  "lon": -83.277,
+  "ref": "VLD"
+ },
+ "Valparaiso, FL": {
+  "lat": 30.481,
+  "lon": -86.516,
+  "ref": "VPS"
+ },
+ "Vernal, UT": {
+  "lat": 40.436,
+  "lon": -109.512,
+  "ref": "VEL"
+ },
+ "Waco, TX": {
+  "lat": 31.611,
+  "lon": -97.23,
+  "ref": "ACT"
+ },
+ "Washington, DC": {
+  "lat": 38.852,
+  "lon": -77.038,
+  "ref": "DCA"
+ },
+ "Waterloo, IA": {
+  "lat": 42.557,
+  "lon": -92.4,
+  "ref": "ALO"
+ },
+ "West Palm Beach/Palm Beach, FL": {
+  "lat": 26.683,
+  "lon": -80.096,
+  "ref": "DJT"
+ },
+ "White Plains, NY": {
+  "lat": 41.067,
+  "lon": -73.708,
+  "ref": "HPN"
+ },
+ "Wichita Falls, TX": {
+  "lat": 33.989,
+  "lon": -98.492,
+  "ref": "SPS"
+ },
+ "Wichita, KS": {
+  "lat": 37.65,
+  "lon": -97.429,
+  "ref": "ICT"
+ },
+ "Williston, ND": {
+  "lat": 48.261,
+  "lon": -103.751,
+  "ref": "XWA"
+ },
+ "Wilmington, DE": {
+  "lat": 39.679,
+  "lon": -75.606,
+  "ref": "ILG"
+ },
+ "Wilmington, NC": {
+  "lat": 34.272,
+  "lon": -77.905,
+  "ref": "ILM"
+ },
+ "Worcester, MA": {
+  "lat": 42.267,
+  "lon": -71.876,
+  "ref": "ORH"
+ },
+ "Yuma, AZ": {
+  "lat": 32.651,
+  "lon": -114.609,
+  "ref": "YUM"
+ }
+}

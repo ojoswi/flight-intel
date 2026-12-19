@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest manifest-version="0.1" xmlns="http://www.tableau.com/xml/extension_manifest">
+  <worksheet-extension id="com.ojo.flightintel" extension-version="1.0.0">
+    <default-locale>en_US</default-locale>
+    <name resource-id="name"/>
+    <description>Flight Intel turns flight data into actionable insights: KPIs, a US route network map, airline rankings, weekly delay trends and the busiest cities, with plain-language tooltips.</description>
+    <author name="Ojoswi Basu" email="" organization="Making Data Literacy Accessible to All" website="https://github.com"/>
+    <min-api-version>1.11</min-api-version>
+    <source-location>
+      <url>http://localhost:8765/index.html</url>
+    </source-location>
+    <icon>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</icon>
+    <encoding id="airline">
+      <display-name resource-id="enc_airline">Airline</display-name>
+      <role-spec>
+        <role-type>discrete-dimension</role-type>
+      </role-spec>
+      <fields max-count="1"/>
+      <tooltip resource-id="tip_airline">Drop Airline Name (or Airline Code).</tooltip>
+    </encoding>
+    <encoding id="route">
+      <display-name resource-id="enc_route">Route</display-name>
+      <role-spec>
+        <role-type>discrete-dimension</role-type>
+      </role-spec>
+      <fields max-count="2"/>
+      <tooltip resource-id="tip_route">Drop Origin City Name first, then Dest City Name.</tooltip>
+    </encoding>
+    <encoding id="date">
+      <display-name resource-id="enc_date">Week</display-name>
+      <data-spec>
+        <data-type>temporal</data-type>
+      </data-spec>
+      <fields max-count="1"/>
+      <tooltip resource-id="tip_date">Drop Flight Date and set it to the exact-date Week (e.g. Week 5, 2015).</tooltip>
+    </encoding>
+    <encoding id="measures">
+      <display-name resource-id="enc_measures">Measures</display-name>
+      <role-spec>
+        <role-type>continuous-measure</role-type>
+      </role-spec>
+      <fields max-count="5"/>
+      <tooltip resource-id="tip_measures">Drop CNT(Airline Code), SUM(Departure Delay), SUM(Arrival Delay). Optional: CNT(Arrival Delay), SUM(Taxi Out).</tooltip>
+    </encoding>
+  </worksheet-extension>
+  <resources>
+    <resource id="name">
+      <text locale="en_US">Flight Intel (localhost)</text>
+    </resource>
+    <resource id="enc_airline"><text locale="en_US">Airline</text></resource>
+    <resource id="enc_route"><text locale="en_US">Route</text></resource>
+    <resource id="enc_date"><text locale="en_US">Week</text></resource>
+    <resource id="enc_measures"><text locale="en_US">Measures</text></resource>
+    <resource id="tip_airline"><text locale="en_US">Drop Airline Name (or Airline Code).</text></resource>
+    <resource id="tip_route"><text locale="en_US">Drop Origin City Name first, then Dest City Name.</text></resource>
+    <resource id="tip_date"><text locale="en_US">Drop Flight Date and set it to the exact-date Week (e.g. Week 5, 2015).</text></resource>
+    <resource id="tip_measures"><text locale="en_US">Drop CNT(Airline Code), SUM(Departure Delay), SUM(Arrival Delay). Optional: CNT(Arrival Delay), SUM(Taxi Out).</text></resource>
+  </resources>
+</manifest>
